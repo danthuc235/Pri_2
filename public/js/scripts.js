@@ -44,14 +44,25 @@ const backToTop =
 
 window.addEventListener("scroll", () => {
 
-    if(window.scrollY > 300){
+    if (window.scrollY > 300) {
 
         backToTop.classList.add("show");
 
-    }else{
+    } else {
 
         backToTop.classList.remove("show");
 
     }
 
 });
+
+const btn_search = document.querySelector("#btn-show");
+const form_search = document.querySelector("#form-show");
+const input1 = document.querySelector("#input-1")
+btn_search.addEventListener("click", () => {
+
+    form_search.classList.toggle("d-none");
+    input1.value = ""
+
+
+})
